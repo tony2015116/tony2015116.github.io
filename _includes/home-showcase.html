@@ -1,7 +1,7 @@
 {% include base_path %}
 {%- comment -%}
   首页「开源 R 包」和「论文与专利」两栏。
-  R 包精选在 _data/home.yml 中编辑（featured: true，最多 6 个）；论文与专利自动读取 _publications 中的全部条目，按时间倒序。
+  R 包精选在 _data/home.yml 中编辑（featured: true，最多 6 个）；论文与专利自动读取 _publications 中的条目（培训除外，只在成果页「培训」页签显示），按时间倒序。
   第一作者 / 第一发明人：authors 的第一个名字是 site.author.name 时自动标出。
 {%- endcomment -%}
 
@@ -22,7 +22,7 @@
 </div>
 
 <div class="home-label">论文与专利</div>
-{% assign pubs = site.publications | sort: "date" | reverse %}
+{% assign pubs = site.publications | where_exp: "p", "p.category != 'training'" | sort: "date" | reverse %}
 <ul class="home-pubs">
 {%- for p in pubs %}
   {%- assign first_author = p.authors | split: "," | first | strip %}
