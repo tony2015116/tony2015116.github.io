@@ -40,10 +40,6 @@ redirect_from:
 
 ## 联系
 
-遇到下面这些情况，欢迎直接来信，我通常在两三天内回复：
-
-- **工具问题**：用 R 包或桌面软件遇到报错、想加新功能（也可以在 GitHub 提 Issue）
-- **同行交流**：基因组选择、测定站数据质控、遗传评估中的经验和难题
-- **分享与合作**：测定站数据分析或 R 语言培训、讲座邀请、开源共建
+欢迎就我的开源工具（问题反馈、功能建议、共建）以及育种数据分析方法与我交流。*观点仅代表个人。*
 
 <p class="contact-line">邮箱 <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a> · <a href="https://github.com/{{ site.author.github }}">GitHub</a></p>
