@@ -27,15 +27,15 @@ author_profile: true
       <span class="y">{{ p.date | date: "%Y" }}</span>
       <div class="body">
         <div class="t">{{ p.title }}</div>
-        <div class="m">{% if p.authors %}{% include highlight-authors.html text=p.authors %}{% endif %}</div>
-        <div class="m">{{ p.venue }}{% if p.number %}，{{ p.number }}{% endif %}
+        {% if p.authors %}<div class="m">{% include highlight-authors.html text=p.authors %}</div>{% endif %}
+        {% if p.venue or p.paperurl or p.codeurl or p.doi or p.pdfurl %}<div class="m">{{ p.venue }}{% if p.number %}，{{ p.number }}{% endif %}
           {% if p.paperurl or p.codeurl or p.doi or p.pdfurl %}<span class="pub-links">
             {% if p.paperurl %}<a href="{{ p.paperurl }}">全文</a>{% endif %}
             {% if p.codeurl %}<a href="{{ p.codeurl }}">代码</a>{% endif %}
             {% if p.doi %}<a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif %}
             {% if p.pdfurl %}<a href="{{ p.pdfurl | relative_url }}">PDF</a>{% endif %}
           </span>{% endif %}
-        </div>
+        </div>{% endif %}
         {% if p.key_finding %}
         <p class="work-summary"><strong>要点</strong>　{{ p.key_finding | escape }}</p>
         {% endif %}
