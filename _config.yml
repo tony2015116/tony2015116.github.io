@@ -105,6 +105,8 @@ publication_category:
     title: '软件著作权'
   books:
     title: '著作'
+  training:
+    title: '培训'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews

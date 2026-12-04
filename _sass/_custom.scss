@@ -173,6 +173,21 @@ html { font-size: 14px; }
   .work-summary strong { color: var(--global-text-color); }
   .pub-links { margin-left: 0.6em; }
   .pub-links a { color: var(--global-text-color-light); border-bottom-color: var(--global-border-color); margin-right: 0.7em; }
+  /* 培训课程的章节列表 */
+  .course-chapters {
+    list-style: none; margin: 0.5em 0 0.1em; padding: 0;
+    font-size: 0.91em;
+    li {
+      display: flex; justify-content: space-between; align-items: baseline; gap: 1em;
+      padding: 0.3em 0; border-bottom: 1px dashed var(--global-border-color);
+    }
+    li:first-child { padding-top: 0.3em; }
+    li:last-child { border-bottom: none; }
+    .ct { color: var(--global-text-color); }
+    a { flex: none; color: var(--global-text-color-light); border-bottom-color: var(--global-border-color); font-variant-numeric: tabular-nums; }
+    a:hover { color: var(--global-text-color); }
+    .internal { flex: none; color: var(--global-text-color-light); opacity: 0.6; }
+  }
 }
 
 /* ---------- 项目列表 ---------- */
