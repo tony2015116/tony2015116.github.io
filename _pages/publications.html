@@ -44,7 +44,7 @@ author_profile: true
           {% for c in p.chapters %}
           <li>
             <span class="ct">{{ c.title }}</span>
-            {% if c.pdf %}<a href="{{ c.pdf | relative_url }}" target="_blank" rel="noopener">PDF{% if c.pages %} · {{ c.pages }} 页{% endif %}</a>{% else %}<span class="internal">内部</span>{% endif %}
+            {% if c.pdf %}<a href="{{ c.pdf | relative_url }}" target="_blank" rel="noopener">PDF{% if c.pages %} · {{ c.pages }} 页{% endif %}</a>{% else %}<span class="internal">未公开</span>{% endif %}
           </li>
           {% endfor %}
         </ol>

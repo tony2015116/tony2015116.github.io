@@ -3,11 +3,9 @@ title: "种猪育种基础与实践"
 collection: publications
 category: training
 date: 2026-11-01
-authors: "郭猛"
-venue: "扬翔农牧育种部内部培训"
-number: "6 讲"
+venue: "共 6 讲"
 key_finding: "面向一线育种与生产人员的系统课程：从育种为什么难、品种品系与杂交利用，到遗传评估和基因组选择。"
-# 章节：有 pdf 的显示下载链接，没有的标注“内部”
+# 章节：有 pdf 的显示下载链接，没有的标注“未公开”
 chapters:
   - title: "1. 种猪育种基础认知"
     pdf: "/files/training/pig-breeding-basics/01-breeding-basics.pdf"
