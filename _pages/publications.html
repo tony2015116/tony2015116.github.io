@@ -39,6 +39,16 @@ author_profile: true
         {% if p.key_finding %}
         <p class="work-summary"><strong>要点</strong>　{{ p.key_finding | escape }}</p>
         {% endif %}
+        {% if p.chapters %}
+        <ol class="course-chapters">
+          {% for c in p.chapters %}
+          <li>
+            <span class="ct">{{ c.title }}</span>
+            {% if c.pdf %}<a href="{{ c.pdf | relative_url }}" target="_blank" rel="noopener">PDF{% if c.pages %} · {{ c.pages }} 页{% endif %}</a>{% else %}<span class="internal">内部</span>{% endif %}
+          </li>
+          {% endfor %}
+        </ol>
+        {% endif %}
       </div>
     </li>
   {% endfor %}
